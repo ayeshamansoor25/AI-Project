@@ -1,0 +1,70 @@
+Place 1,Place 2,Distance
+Gate I,Mosque,107.57
+Gate I,EE Lawn,160.66
+Gate I,EE Department,133.58
+Gate II,EE Department,142.81
+EE Lawn,EE Department,51.53
+EE Lawn,Mosque,105.83
+EE Lawn,CS Lawn,120.49
+EE Lawn,Physics Department,61.62
+EE Department,Mosque,105.83
+EE Department,Physics Department,80.33
+CS Lawn,CS Department,80.33
+CS Lawn,Library,133.58
+CS Department,Faculty Offices,30.81
+CS Department,Physics Department,95.95
+Faculty Offices,Admission Office,50.33
+Faculty Offices,Security Office,92.43
+Faculty Offices,Transport Office,92.43
+Admission Office,Security Office,60.04
+Admission Office,Transport Office,60.04
+Admission Office,Cafe,66.79
+Admission Office,N-Block,83.22
+Library,Cafe,95.95
+Library,N-Block,66.79
+Cafe,N-Block,60.04
+Cafe,Security Office,83.22
+Cafe,Transport Office,83.22
+Cafe,BBA Department,120.09
+Security Office,Transport Office,0
+Security Office,BBA Department,95.95
+BBA Department,Sports Court,66.79
+BBA Department,Business Incubation Center,77.33
+Sports Court,Business Incubation Center,80.33
+Sports Court,Buses Parking,103.07
+Buses Parking,Gate III,66.79
+Mosque,Gate I,107.57
+EE Lawn,Gate I,160.66
+EE Department,Gate I,133.58
+EE Department,Gate II,142.81
+EE Department,EE Lawn,51.53
+Mosque,EE Lawn,105.83
+CS Lawn,EE Lawn,120.49
+Physics Department,EE Lawn,61.62
+Mosque,EE Department,105.83
+Physics Department,EE Department,80.33
+CS Department,CS Lawn,80.33
+Library,CS Lawn,133.58
+Faculty Offices,CS Department,30.81
+Physics Department,CS Department,95.95
+Admission Office,Faculty Offices,50.33
+Security Office,Faculty Offices,92.43
+Transport Office,Faculty Offices,92.43
+Security Office,Admission Office,60.04
+Transport Office,Admission Office,60.04
+Cafe,Admission Office,66.79
+N-Block,Admission Office,83.22
+Cafe,Library,95.95
+N-Block,Library,66.79
+N-Block,Cafe,60.04
+Security Office,Cafe,83.22
+Transport Office,Cafe,83.22
+BBA Department,Cafe,120.09
+Transport Office,Security Office,0
+BBA Department,Security Office,95.95
+Sports Court,BBA Department,66.79
+Business Incubation Center,BBA Department,77.33
+Business Incubation Center,Sports Court,80.33
+Buses Parking,Sports Court,103.07
+Buses Parking,Business Incubation Center,80.33
+Gate III,Buses Parking,66.79

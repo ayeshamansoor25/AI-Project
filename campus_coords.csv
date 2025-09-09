@@ -1,0 +1,21 @@
+Place,Lat_Deg,Lat_Min,Lat_Sec,Lat_Dir,Lon_Deg,Lon_Min,Lon_Sec,Lon_Dir
+Gate I,33,39,8,N,73,9,25,E
+Gate II,33,39,6,N,73,9,28,E
+Mosque,33,39,7,N,73,9,21,E
+EE Department,33,39,4,N,73,9,23,E
+EE Lawn,33,39,4,N,73,9,21,E
+Physics Department,33,39,2,N,73,9,21,E
+CS Department,33,38,59,N,73,9,20,E
+CS Lawn,33,39,1,N,73,9,18,E
+Faculty Offices,33,38,58,N,73,9,20,E
+Admission Office,33,38,56,N,73,9,18,E
+Security Office,33,38,55,N,73,9,20,E
+Transport Office,33,38,55,N,73,9,20,E
+Library,33,38,57,N,73,9,16,E
+N-Block,33,38,55,N,73,9,15,E
+Cafe,33,38,54,N,73,9,17,E
+BBA Department,33,38,52,N,73,9,21,E
+Sports Court,33,38,50,N,73,9,22,E
+Business Incubation Center,33,38,52,N,73,9,24,E
+Buses Parking,33,38,50,N,73,9,26,E
+Gate III,33,38,52,N,73,9,27,E
